@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="JWT Login Authentication API Banner" width="100%" />
-
 <br />
 
 # 🔐 JWT Login Authentication API
@@ -28,8 +26,6 @@
 </p>
 
 </div>
-
-<img src="./assets/divider.svg" width="100%" alt="divider" />
 
 ## ✨ Project Overview & Features
 
@@ -69,8 +65,6 @@ sequenceDiagram
     S-->>C: 200 OK (id, name, email)
 ```
 
-<img src="./assets/divider.svg" width="100%" alt="divider" />
-
 ## 🛠️ Tech Stack & Dependencies
 
 | 🧩 Package | 📌 Version | 🎯 Purpose |
@@ -83,8 +77,6 @@ sequenceDiagram
 
 - **⚙️ Runtime:** Node.js (`commonjs` modules)
 - **🗄️ Database:** MongoDB
-
-<img src="./assets/divider.svg" width="100%" alt="divider" />
 
 ## 📁 Project File Structure
 
@@ -138,8 +130,6 @@ jwt-login/
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt="divider" />
-
 ## ⚙️ Environment Variables
 
 Create a `.env` file in the root directory (`jwt-login/.env`) with the following variables:
@@ -155,8 +145,6 @@ JWT_SECRET=your_jwt_secret_key
 - 🔑 `JWT_SECRET` *(required)* — Secret key used to sign and verify JWT tokens.
 
 > ⚠️ **Security Note:** Never commit `.env` with real credentials or secrets to GitHub.
-
-<img src="./assets/divider.svg" width="100%" alt="divider" />
 
 ## 🚀 Getting Started
 
@@ -177,8 +165,6 @@ JWT_SECRET=your_jwt_secret_key
    Connected to MongoDB
    Server running on port 5000
    ```
-
-<img src="./assets/divider.svg" width="100%" alt="divider" />
 
 ## 📡 API Endpoints & Outputs
 
@@ -255,26 +241,22 @@ JWT_SECRET=your_jwt_secret_key
   ```
 - **📊 Status Codes:** `200 OK` • `401 Unauthorized` • `404 Not Found` • `500 Internal Server Error`
 
-<img src="./assets/divider.svg" width="100%" alt="divider" />
-
 ## 📸 Postman Screenshots (Request & Output)
 
 ### 1️⃣ Register User (`POST /api/auth/register`)
 > Shows the JSON request body and the `409 Conflict` response (`"Email is already registered."`) when registering with an existing email.
 
-![Register User Postman Output](./screenshots/register-user.png)
+![Register User Postman Output](./img/register.png)
 
 ### 2️⃣ Login User (`POST /api/auth/login`)
 > Shows the JSON credentials and the `200 OK` response containing `"Login successful."`, the generated JWT `token`, and `user` details.
 
-![Login User Postman Output](./screenshots/login-user.png)
+![Login User Postman Output](./img/login.png)
 
 ### 3️⃣ Get Profile (`GET /api/auth/profile`)
 > Shows the `Bearer Token` authorization header and the `200 OK` protected profile output (`id`, `name`, `email`).
 
-![Get Profile Postman Output](./screenshots/get-profile.png)
-
-<img src="./assets/divider.svg" width="100%" alt="divider" />
+![Get Profile Postman Output](./img/profile.png)
 
 ## 📄 License
 
